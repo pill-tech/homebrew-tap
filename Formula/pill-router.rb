@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.8/pill-router-v0.1.8-aarch64-apple-darwin.tar.gz"
-      sha256 "7e4d3e96078e83abb07179306456edee3ce3a0ca9c88304ccf9c74b257c5a6fe"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-aarch64-apple-darwin.tar.gz"
+      sha256 "8ed548a09fe8fbf3d3f3c8e001f216baa0b172ff3ca1873d23eedbb158d9c2f6"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.8/pill-router-v0.1.8-x86_64-apple-darwin.tar.gz"
-      sha256 "acc1d6caf122aa1ef7cffc597765c4018062bf0b7351d15a7a644e6d8e6b732b"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-x86_64-apple-darwin.tar.gz"
+      sha256 "53416ac84fca4829ba1d19e846db962aad2228600925ad3fd1e5481c4c6e25d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.8/pill-router-v0.1.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dd9c89baa763e038e5ce4da98fb4df580030b754c7043411bf07e1824338352e"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f4c72ce7f53afdcf1f6a5b221ff56cb8a2d704adbb82284b14ad8772ef2b5ca3"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.8/pill-router-v0.1.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3d7b7d2646054e250f442da65ef5aa8b5bfad5e6d528d499ac7ce3707d36a7dd"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cbde688dd6e4878c7cc2f1400f677db37e893a3d24d5f441adb34b2ab5ce7340"
     end
   end
 
