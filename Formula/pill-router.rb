@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.11"
+  version "0.1.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.11/pill-router-v0.1.11-aarch64-apple-darwin.tar.gz"
-      sha256 "d97e095337f440b2d87dc7e2f002445eb4fbed5bf8132485fb32fba0f5957339"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-aarch64-apple-darwin.tar.gz"
+      sha256 "3cb93a19045608249844aa9e79c07c43089cfdad6c815d3c3dd6d48f8589f805"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.11/pill-router-v0.1.11-x86_64-apple-darwin.tar.gz"
-      sha256 "3c06449e2366958a35f6f5c0c03209997eaa5084751a7a2463deb8f59ee5f1c2"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-x86_64-apple-darwin.tar.gz"
+      sha256 "802f58323a0748f276a5f3a84e5c21aa615a159bf40a136c52957de660c22516"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.11/pill-router-v0.1.11-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c3afd9fedcbf35dd069af1f0330dc6e48a5b4ef2a3d8abe650f0364b7e19a163"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "21584dd181ed6cfed2b3e68bb6fda8751ca7644318e11243e369b64aa51f91ad"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.11/pill-router-v0.1.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "70ba9b93a177ad99ec0e86a899051150d2226e497bc4e3ce89bc3ff0f925a758"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1adb497121e293ec89e91b6aea6db2862f9badfff3bde119b9460c470f8c1c91"
     end
   end
 
