@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-aarch64-apple-darwin.tar.gz"
-      sha256 "8ed548a09fe8fbf3d3f3c8e001f216baa0b172ff3ca1873d23eedbb158d9c2f6"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.10/pill-router-v0.1.10-aarch64-apple-darwin.tar.gz"
+      sha256 "f7fd398b5f5b808a8618616bce815a58f741ba25516f34d4eb49baa02edf2dba"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-x86_64-apple-darwin.tar.gz"
-      sha256 "53416ac84fca4829ba1d19e846db962aad2228600925ad3fd1e5481c4c6e25d3"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.10/pill-router-v0.1.10-x86_64-apple-darwin.tar.gz"
+      sha256 "ad2d389287c01ee14db71a6f9e9f313356657e2fef5ad4647e0c868da1d8c125"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f4c72ce7f53afdcf1f6a5b221ff56cb8a2d704adbb82284b14ad8772ef2b5ca3"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.10/pill-router-v0.1.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cc971dce60258ab0836138b2be3f6b42d8a090b20538477f5932d8ed99a635ba"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.9/pill-router-v0.1.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cbde688dd6e4878c7cc2f1400f677db37e893a3d24d5f441adb34b2ab5ce7340"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.10/pill-router-v0.1.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "84d6196dd37e6a9aed5d967d06f5c5f557c448e1d03f1ebb9a3164954a7412d6"
     end
   end
 
