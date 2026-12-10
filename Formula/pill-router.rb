@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.12"
+  version "0.1.13"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-aarch64-apple-darwin.tar.gz"
-      sha256 "3cb93a19045608249844aa9e79c07c43089cfdad6c815d3c3dd6d48f8589f805"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-aarch64-apple-darwin.tar.gz"
+      sha256 "dd704f1c9bdca3b03d3466a96147304d9a9ebb4ac188faeab210764c1f083c49"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-x86_64-apple-darwin.tar.gz"
-      sha256 "802f58323a0748f276a5f3a84e5c21aa615a159bf40a136c52957de660c22516"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-x86_64-apple-darwin.tar.gz"
+      sha256 "9d57dcfbe28ceb263b5587ad72032ce1c519011c703d8e3a5f22ddd6992ece64"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "21584dd181ed6cfed2b3e68bb6fda8751ca7644318e11243e369b64aa51f91ad"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0fd9337a5056e9b6be0f06f2ccaadf12922c08d8da59f6db85c011da62530400"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.12/pill-router-v0.1.12-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1adb497121e293ec89e91b6aea6db2862f9badfff3bde119b9460c470f8c1c91"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "08595e5f5c1d0a8d8f5703de1729c37d200c9f7837cf0113b9426e3961b05e9e"
     end
   end
 
