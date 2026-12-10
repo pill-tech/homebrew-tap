@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.13"
+  version "0.1.14"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-aarch64-apple-darwin.tar.gz"
-      sha256 "dd704f1c9bdca3b03d3466a96147304d9a9ebb4ac188faeab210764c1f083c49"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-aarch64-apple-darwin.tar.gz"
+      sha256 "7825aa2cafad820842b24e08f177a59959c05aab01b87365cec19b81a8b0a8b6"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-x86_64-apple-darwin.tar.gz"
-      sha256 "9d57dcfbe28ceb263b5587ad72032ce1c519011c703d8e3a5f22ddd6992ece64"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-x86_64-apple-darwin.tar.gz"
+      sha256 "e1051cc79cfda37c44cbedc95fbfb4d73601769c437068b0af9e7756c31dbfaa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0fd9337a5056e9b6be0f06f2ccaadf12922c08d8da59f6db85c011da62530400"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1ab384538d1130b239aa93849de47f4043e2a027fa9057ee7c688e50b62aac62"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.13/pill-router-v0.1.13-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "08595e5f5c1d0a8d8f5703de1729c37d200c9f7837cf0113b9426e3961b05e9e"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e8b2a491973abf94f2fa8392f59891e5f16a975d71ba7f7ed2c2587d88364f10"
     end
   end
 
