@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.14"
+  version "0.1.15"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-aarch64-apple-darwin.tar.gz"
-      sha256 "7825aa2cafad820842b24e08f177a59959c05aab01b87365cec19b81a8b0a8b6"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.15/pill-router-v0.1.15-aarch64-apple-darwin.tar.gz"
+      sha256 "f98474b100508154705f6706bf63ac6b1b395d1e4e0f65a3f178cb1ba851b92b"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-x86_64-apple-darwin.tar.gz"
-      sha256 "e1051cc79cfda37c44cbedc95fbfb4d73601769c437068b0af9e7756c31dbfaa"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.15/pill-router-v0.1.15-x86_64-apple-darwin.tar.gz"
+      sha256 "05dd997cb22c834c045d5b74bb35f77786a7fc4950bb0d054f13ce2431200dc0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1ab384538d1130b239aa93849de47f4043e2a027fa9057ee7c688e50b62aac62"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.15/pill-router-v0.1.15-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5d62f6ccc4708a33d6cef217030ecb493667a6a46d7de473441fec4c65d28d5f"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.14/pill-router-v0.1.14-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e8b2a491973abf94f2fa8392f59891e5f16a975d71ba7f7ed2c2587d88364f10"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.15/pill-router-v0.1.15-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a3f6ec1515dd19b042a290975e06bf84b39fca88a0908ad7ac2fa3156da09e57"
     end
   end
 
