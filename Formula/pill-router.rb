@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.17"
+  version "0.1.18"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.17/pill-router-v0.1.17-aarch64-apple-darwin.tar.gz"
-      sha256 "a145ebce4f49be46f63c1abbd211eb02b5335dc5747bb18223cb96996b21a9d4"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-aarch64-apple-darwin.tar.gz"
+      sha256 "472d240326a82e67f0fc79d29aacbcbf3ae80441c6bf3ba379b89184db685d80"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.17/pill-router-v0.1.17-x86_64-apple-darwin.tar.gz"
-      sha256 "184ff025ab0b5dacb1c9048e8e5eb2a32851e36f15a66932fec9c1c8380497be"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-x86_64-apple-darwin.tar.gz"
+      sha256 "87bb6db1ac7874de91ee4c37815eb75ef341da9492343a513292183f330502a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.17/pill-router-v0.1.17-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e48fb32d397721b34187e5db7e9e9f03fe874f2f024c6d999be7f150d633170a"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "28c6c99b93327f033b4146d0e706dc1b5c055e2aa80bc6c10027d2f91ed91034"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.17/pill-router-v0.1.17-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "aac7cc8fb40d1d1c6509f9bde7862897ce979701ccc51eb692ae1bbd1df7e921"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9b5c6df906e5b88a4bf344003638ca8fc2cd639d639c08a111dd49ce9631b2b8"
     end
   end
 
