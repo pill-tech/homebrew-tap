@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.21"
+  version "0.1.22"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-aarch64-apple-darwin.tar.gz"
-      sha256 "f3cbed664de5d0022e32f33eaa6d3935d309d670c7aedf1fb079be1c52c719c1"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-aarch64-apple-darwin.tar.gz"
+      sha256 "6d4560b1b439b16aa087e733b29e2c021850addef1add9312a411384e194e68e"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-x86_64-apple-darwin.tar.gz"
-      sha256 "079522fdaef1192babd7104dcb2ba4f5159da023ceaf6ac1d7d357e12b546b07"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-x86_64-apple-darwin.tar.gz"
+      sha256 "23da1d2ee2ff6f6bfeaccf7cb136ffd88c094e428b263cedeced8b4816fc7962"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "03d48475a212f188c00319f27b408b12d02bef8f229947c40c6519ca43ecd5ef"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "df1cedf921ca74be0bfd4a1eb1c5b9b33fc968861e90a28f15686b5b98d9f709"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18fa4a48cbe1ac30751cc4b47d887ed1da482c322a3c11d423414711b1d91cb1"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4dedb05bc1f915c4c37778d032b11eb8c06255c3202acdc4664accec0c504004"
     end
   end
 
