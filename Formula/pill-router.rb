@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.18"
+  version "0.1.19"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-aarch64-apple-darwin.tar.gz"
-      sha256 "472d240326a82e67f0fc79d29aacbcbf3ae80441c6bf3ba379b89184db685d80"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-aarch64-apple-darwin.tar.gz"
+      sha256 "80a4ab5511d849835a40ca69be6cd50a6bf7421f37da4f3d3b6c616143f543b7"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-x86_64-apple-darwin.tar.gz"
-      sha256 "87bb6db1ac7874de91ee4c37815eb75ef341da9492343a513292183f330502a6"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-x86_64-apple-darwin.tar.gz"
+      sha256 "0d9b11d27bd2d72edcda1781e86b237b08f1feae3753efc4377280eb0d750a0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "28c6c99b93327f033b4146d0e706dc1b5c055e2aa80bc6c10027d2f91ed91034"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7f13de27cd1176530d5a4fab55be684ebccf6484faaf0188717a533f8eca9601"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.18/pill-router-v0.1.18-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9b5c6df906e5b88a4bf344003638ca8fc2cd639d639c08a111dd49ce9631b2b8"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e7ef6c5a1142c18e371c3f9e2fced08263ff94710fcc90b0d62ec359c16d96a1"
     end
   end
 
