@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.20"
+  version "0.1.21"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-aarch64-apple-darwin.tar.gz"
-      sha256 "97aec78c0571d93066db221d67612a2c79702f017c39ca2304e6057d77d562ab"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-aarch64-apple-darwin.tar.gz"
+      sha256 "f3cbed664de5d0022e32f33eaa6d3935d309d670c7aedf1fb079be1c52c719c1"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-x86_64-apple-darwin.tar.gz"
-      sha256 "d8cf524f0acaf451a4dbad445971df5c0e080d516b64666c71dacfc53e074d58"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-x86_64-apple-darwin.tar.gz"
+      sha256 "079522fdaef1192babd7104dcb2ba4f5159da023ceaf6ac1d7d357e12b546b07"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d0b731b0712374a5d072b4f1625a831fe57aad7e71387530796eeb0b028683a0"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "03d48475a212f188c00319f27b408b12d02bef8f229947c40c6519ca43ecd5ef"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9997352b0aea28ca321a0ce056dd7cf39080d1510657ccf0c7e5bc4f1cfca5f6"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.21/pill-router-v0.1.21-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "18fa4a48cbe1ac30751cc4b47d887ed1da482c322a3c11d423414711b1d91cb1"
     end
   end
 
