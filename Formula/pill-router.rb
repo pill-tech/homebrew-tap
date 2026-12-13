@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.19"
+  version "0.1.20"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-aarch64-apple-darwin.tar.gz"
-      sha256 "80a4ab5511d849835a40ca69be6cd50a6bf7421f37da4f3d3b6c616143f543b7"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-aarch64-apple-darwin.tar.gz"
+      sha256 "97aec78c0571d93066db221d67612a2c79702f017c39ca2304e6057d77d562ab"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-x86_64-apple-darwin.tar.gz"
-      sha256 "0d9b11d27bd2d72edcda1781e86b237b08f1feae3753efc4377280eb0d750a0c"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-x86_64-apple-darwin.tar.gz"
+      sha256 "d8cf524f0acaf451a4dbad445971df5c0e080d516b64666c71dacfc53e074d58"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7f13de27cd1176530d5a4fab55be684ebccf6484faaf0188717a533f8eca9601"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d0b731b0712374a5d072b4f1625a831fe57aad7e71387530796eeb0b028683a0"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.19/pill-router-v0.1.19-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e7ef6c5a1142c18e371c3f9e2fced08263ff94710fcc90b0d62ec359c16d96a1"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.20/pill-router-v0.1.20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9997352b0aea28ca321a0ce056dd7cf39080d1510657ccf0c7e5bc4f1cfca5f6"
     end
   end
 
