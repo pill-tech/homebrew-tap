@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.22"
+  version "0.1.23"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-aarch64-apple-darwin.tar.gz"
-      sha256 "6d4560b1b439b16aa087e733b29e2c021850addef1add9312a411384e194e68e"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-aarch64-apple-darwin.tar.gz"
+      sha256 "882b5f4c27abd038d2837e11e7a5669f00015104b77f29f33a51e28587f10fda"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-x86_64-apple-darwin.tar.gz"
-      sha256 "23da1d2ee2ff6f6bfeaccf7cb136ffd88c094e428b263cedeced8b4816fc7962"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-x86_64-apple-darwin.tar.gz"
+      sha256 "7f3f7cb7b91ee48223225a4d46acfb47c23ca9527d95703fba9ef85fbeae7037"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "df1cedf921ca74be0bfd4a1eb1c5b9b33fc968861e90a28f15686b5b98d9f709"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5f2140d653caff2dcb178d02c2d5041b75371638b6c2df0c759710433aefa297"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.22/pill-router-v0.1.22-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4dedb05bc1f915c4c37778d032b11eb8c06255c3202acdc4664accec0c504004"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dadabf44115165039633831fb2fd0791332c9aef282f5ecb9f79d4789f442ed9"
     end
   end
 
