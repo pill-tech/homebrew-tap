@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.25"
+  version "0.1.27"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-aarch64-apple-darwin.tar.gz"
-      sha256 "3a941b7810753452904ba9249b89074fa4e98b7fba69990f73dfbbca3481dfc7"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-aarch64-apple-darwin.tar.gz"
+      sha256 "9b45002c56a39b3f1cfb5c27c16985cbd3710721379018c68741557d2a86f7cc"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-x86_64-apple-darwin.tar.gz"
-      sha256 "d0b34891dcc8d37e6339628e076f01eee2a3c5432e57242a42f34459cf541938"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-x86_64-apple-darwin.tar.gz"
+      sha256 "d080bc8f9388cb85df3af79704d7035e02aaee3bc3c4093d093aca688dd4263c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e6f50876c7ed8e7ab1930a6c2d0717ace8ea4e6d3f5f3c7eff09a4b522b1fb3f"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ea89472f1feadf838773c9a6ab99d02188957ec6d25bfc33b9b65431ef0801fe"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e065b629e60ca47c2b6630981509d45c50f0b91f7a5abfae2d96d409fa3eb137"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fb9b0002ab464dcfe296f81c9a838f29e8f5984274a301ab82e4c01e933ea3e7"
     end
   end
 
