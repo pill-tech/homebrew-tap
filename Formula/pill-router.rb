@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.24"
+  version "0.1.25"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-aarch64-apple-darwin.tar.gz"
-      sha256 "e4d8305f870603a90f979eb0a2f6ebd009b895723949051131e6b5a82b7a1d2a"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-aarch64-apple-darwin.tar.gz"
+      sha256 "3a941b7810753452904ba9249b89074fa4e98b7fba69990f73dfbbca3481dfc7"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-x86_64-apple-darwin.tar.gz"
-      sha256 "a56b594cc4b7c834d7205ff8dc65102acf3445dc82ca2b1075245932acd9624d"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-x86_64-apple-darwin.tar.gz"
+      sha256 "d0b34891dcc8d37e6339628e076f01eee2a3c5432e57242a42f34459cf541938"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "422fad46e43e71391c1e90d10e138e9044ec926386b4bb95af599d537f582d3c"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e6f50876c7ed8e7ab1930a6c2d0717ace8ea4e6d3f5f3c7eff09a4b522b1fb3f"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "af594bcc48b03556dae8f404e121d19f08f3a2cb71b67c5e3fc0c7cb4d50e507"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.25/pill-router-v0.1.25-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e065b629e60ca47c2b6630981509d45c50f0b91f7a5abfae2d96d409fa3eb137"
     end
   end
 
