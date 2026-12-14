@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.23"
+  version "0.1.24"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-aarch64-apple-darwin.tar.gz"
-      sha256 "882b5f4c27abd038d2837e11e7a5669f00015104b77f29f33a51e28587f10fda"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-aarch64-apple-darwin.tar.gz"
+      sha256 "e4d8305f870603a90f979eb0a2f6ebd009b895723949051131e6b5a82b7a1d2a"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-x86_64-apple-darwin.tar.gz"
-      sha256 "7f3f7cb7b91ee48223225a4d46acfb47c23ca9527d95703fba9ef85fbeae7037"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-x86_64-apple-darwin.tar.gz"
+      sha256 "a56b594cc4b7c834d7205ff8dc65102acf3445dc82ca2b1075245932acd9624d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f2140d653caff2dcb178d02c2d5041b75371638b6c2df0c759710433aefa297"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "422fad46e43e71391c1e90d10e138e9044ec926386b4bb95af599d537f582d3c"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.23/pill-router-v0.1.23-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dadabf44115165039633831fb2fd0791332c9aef282f5ecb9f79d4789f442ed9"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.24/pill-router-v0.1.24-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "af594bcc48b03556dae8f404e121d19f08f3a2cb71b67c5e3fc0c7cb4d50e507"
     end
   end
 
