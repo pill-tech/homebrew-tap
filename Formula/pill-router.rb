@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.27"
+  version "0.1.28"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-aarch64-apple-darwin.tar.gz"
-      sha256 "9b45002c56a39b3f1cfb5c27c16985cbd3710721379018c68741557d2a86f7cc"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-aarch64-apple-darwin.tar.gz"
+      sha256 "da38a9cde93cb1dd00d515a21e8a616cfa6e342cbeea8b15d51b66e5ef818411"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-x86_64-apple-darwin.tar.gz"
-      sha256 "d080bc8f9388cb85df3af79704d7035e02aaee3bc3c4093d093aca688dd4263c"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-x86_64-apple-darwin.tar.gz"
+      sha256 "08f21ce3a20c4d64e10b0e9215ace90862fdbd11e4c8aa72be3c2f25cb2bd6c7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ea89472f1feadf838773c9a6ab99d02188957ec6d25bfc33b9b65431ef0801fe"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ee3650509849d5254df186fc61a7e56d88ecc21a0bab41cd9210a67ca361248e"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.27/pill-router-v0.1.27-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb9b0002ab464dcfe296f81c9a838f29e8f5984274a301ab82e4c01e933ea3e7"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "258ee5ccf8990fde0019df77ca75608f7aba6b5e6cfbfee2fd50bcabe3684bbe"
     end
   end
 
