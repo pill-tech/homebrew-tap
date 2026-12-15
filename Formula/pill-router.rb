@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.28"
+  version "0.1.29"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-aarch64-apple-darwin.tar.gz"
-      sha256 "da38a9cde93cb1dd00d515a21e8a616cfa6e342cbeea8b15d51b66e5ef818411"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.29/pill-router-v0.1.29-aarch64-apple-darwin.tar.gz"
+      sha256 "adbf8acc4421dbb8debd5aaacec16e23033c8f54db0f01449c6abc82bee1ec0d"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-x86_64-apple-darwin.tar.gz"
-      sha256 "08f21ce3a20c4d64e10b0e9215ace90862fdbd11e4c8aa72be3c2f25cb2bd6c7"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.29/pill-router-v0.1.29-x86_64-apple-darwin.tar.gz"
+      sha256 "7cdef99e3b85857de967ccf2e133932d8d4d487111d84f10007e9d6065ede2fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ee3650509849d5254df186fc61a7e56d88ecc21a0bab41cd9210a67ca361248e"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.29/pill-router-v0.1.29-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e4f6720eb044f3115c35fcba79a3ebb5590e6253b6a2f935ffae26adbe02bd82"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.28/pill-router-v0.1.28-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "258ee5ccf8990fde0019df77ca75608f7aba6b5e6cfbfee2fd50bcabe3684bbe"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.29/pill-router-v0.1.29-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a4c1d1969340af7b9ecac45b04a01e3743c4e97e6bef4e1288f4ec7925ff13c"
     end
   end
 
