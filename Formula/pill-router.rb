@@ -2,28 +2,28 @@
 class PillRouter < Formula
   desc "ACP-first AI subscription and API router with quota forecasting"
   homepage "https://github.com/pill-tech/pill-router"
-  version "0.1.30"
+  version "0.1.31"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.30/pill-router-v0.1.30-aarch64-apple-darwin.tar.gz"
-      sha256 "411dcfa1399d6cbca32bf82e166f733e61d957b56071cc59ccc017a6aa8e47d5"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.31/pill-router-v0.1.31-aarch64-apple-darwin.tar.gz"
+      sha256 "243f71b2f7d0fc87b7f2f778210ad0bd1e00c120da958daef25a0c8563853c92"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.30/pill-router-v0.1.30-x86_64-apple-darwin.tar.gz"
-      sha256 "51d7acf6bbd377cdbc433a266aa3e8957d83ca948a3ba72f8396f701318f3cb2"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.31/pill-router-v0.1.31-x86_64-apple-darwin.tar.gz"
+      sha256 "4f19c874aee7620350cc046b28583a6acb96a1015eebdd7c15b5d076a22abbf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.30/pill-router-v0.1.30-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5bbf5f91e70c4af0d1e077dcfe37daa9c804bcbb91f795c860599fb253a6c0a5"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.31/pill-router-v0.1.31-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f237ee53efaf34ab8c4cc3c71c411b0a188389c74940737179499efb5225b204"
     end
     on_intel do
-      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.30/pill-router-v0.1.30-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ad4beb35b449a741e074d71b86f69df75cbec23d32c6b56ddaeba8cdc8fc2607"
+      url "https://github.com/pill-tech/pill-router/releases/download/v0.1.31/pill-router-v0.1.31-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "68f6cf5175e4a6899377e0a737682f6079a48c322e957f35c2c139b921f2a9b2"
     end
   end
 
