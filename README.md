@@ -1,6 +1,12 @@
 # pill-tech Homebrew Tap
 
-Official Homebrew formulae for [pill.dev](https://pill.dev) tools.
+Official Homebrew cask and formulae for [pill.dev](https://pill.dev).
+
+## Install Pill (macOS)
+
+```bash
+brew install --cask pill-tech/tap/pill
+```
 
 ## Install `pill-router`
 
