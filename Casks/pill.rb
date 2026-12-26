@@ -1,8 +1,8 @@
 # Rendered by pill/scripts/render-homebrew-cask.sh for pill-tech/homebrew-tap
 # (Casks/pill.rb); do not edit the rendered file by hand.
 cask "pill" do
-  version "1.0.0"
-  sha256 "a22761b19bfcd4dd3fb212d97e9fed9ed78e7c973ceb253348813f6537c81049"
+  version "1.0.1"
+  sha256 "ee9171a332f926860de2a20fdc210565ef5185cf2c976d3d6dad67b97cc53c59"
 
   url "https://releases.pill.dev/v#{version}/Pill-v#{version}-macos-universal.dmg"
   name "Pill"
